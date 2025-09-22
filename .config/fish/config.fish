@@ -149,7 +149,7 @@ alias kssh "kitty +kitten ssh"
 alias web 'cd /var/www/html'
 alias da 'date "+%Y-%m-%d %A %T %Z"'
 alias random-lock 'betterlockscreen -u ~/Wallpapers/Pictures --fx blur -l'
-alias anime '~/matriarch/scripts/ani-cli'
+alias anime '~/mir/scripts/ani-cli'
 
 # NOTE: LLMS
 alias llama-chat "llama-simple-chat -m ~/LLMS/qwen2.5-0.5b-instruct-q4_k_m.gguf -ngl 12"
