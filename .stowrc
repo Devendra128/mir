@@ -1,0 +1,11 @@
+--target=$HOME
+--ignore=.stowrc
+--ignore=screenshots
+--ignore=nthng
+--ignore=scripts
+--ignore=pictrs
+--ignore=guide
+--ignore=README
+--ignore=LICENSE
+--ignore=.git
+--ignore=.gitignore
